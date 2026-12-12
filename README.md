@@ -1,5 +1,5 @@
 <!-- readme-visual-refresh:banner -->
-![MosicaFormer — animated terrain for satellite image super-resolution](assets/readme/banner.svg)
+![MosicaFormer — satellite imagery before and after Swin Transformer super-resolution (illustration)](assets/readme/banner.svg)
 <!-- /readme-visual-refresh:banner -->
 
 # MosicaFormer
