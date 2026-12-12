@@ -1,5 +1,5 @@
 <!-- readme-visual-refresh:banner -->
-![MosicaFormer — hand-drawn project banner](assets/readme/banner.svg)
+![MosicaFormer — animated terrain for satellite image super-resolution](assets/readme/banner.svg)
 <!-- /readme-visual-refresh:banner -->
 
 # MosicaFormer
@@ -10,5 +10,5 @@ Aiming for combining Landsat (30m) and MODIS (500m) satellite
 ![](https://imagecollection.oss-cn-beijing.aliyuncs.com/office/20241124200027.png)
 
 <!-- readme-visual-refresh:artwork-source -->
-[Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
+[Animated banner · SVG](assets/readme/banner.svg)
 <!-- /readme-visual-refresh:artwork-source -->
